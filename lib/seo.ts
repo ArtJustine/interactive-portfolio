@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import type { ProjectPageData } from "@/lib/projects"
 
 export const SITE_URL = "https://artgonzales.dev"
 export const SITE_NAME = "Art Gonzales"
@@ -157,6 +158,52 @@ export function sectionJsonLd(page: SectionPage) {
           { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
           { "@type": "ListItem", position: 2, name: page.name, item: `${SITE_URL}${page.path}` },
         ],
+      },
+    ],
+  }
+}
+
+export function projectJsonLd(project: ProjectPageData) {
+  const url = `${SITE_URL}/frontend/${project.slug}`
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": `${url}#page`,
+        url,
+        name: `${project.metaTitle} | ${SITE_NAME}`,
+        description: project.metaDescription,
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        about: { "@id": `${url}#service` },
+        primaryImageOfPage: { "@type": "ImageObject", url: `${SITE_URL}${project.image}` },
+        inLanguage: "en",
+      },
+      {
+        "@type": "Service",
+        "@id": `${url}#service`,
+        name: project.projectType,
+        serviceType: project.projectType,
+        description: project.intro,
+        provider: { "@id": `${SITE_URL}/#person` },
+        areaServed: "Worldwide",
+        url,
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+          { "@type": "ListItem", position: 2, name: "Web Development", item: `${SITE_URL}/frontend` },
+          { "@type": "ListItem", position: 3, name: project.name, item: url },
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: project.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
       },
     ],
   }

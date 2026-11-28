@@ -11,6 +11,8 @@ export interface Project {
   image: string
   category: string
   externalUrl: string
+  /** Internal case study page. When set, the card links here instead of the live site. */
+  internalHref?: string
   videoSrc?: string // Optional video source for video projects
 }
 
@@ -37,6 +39,7 @@ export default function ProjectsGrid({ projects }: ProjectsGridProps) {
               category={project.category}
               index={index}
               externalUrl={project.externalUrl}
+              internalHref={project.internalHref}
             />
           ))}
         </motion.div>

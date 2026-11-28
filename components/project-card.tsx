@@ -3,8 +3,9 @@
 import type React from "react"
 import { useState, useRef } from "react"
 import Image from "next/image"
+import Link from "next/link"
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion"
-import { ExternalLink } from "lucide-react"
+import { ExternalLink, ArrowUpRight } from "lucide-react"
 
 interface ProjectCardProps {
   title: string
@@ -13,9 +14,12 @@ interface ProjectCardProps {
   category: string
   index: number
   externalUrl: string
+  internalHref?: string
 }
 
-export default function ProjectCard({ title, description, image, category, index, externalUrl }: ProjectCardProps) {
+const MotionLink = motion.create(Link)
+
+export default function ProjectCard({ title, description, image, category, index, externalUrl, internalHref }: ProjectCardProps) {
   const cardRef = useRef<HTMLAnchorElement>(null)
   const [isHovered, setIsHovered] = useState(false)
 
@@ -53,13 +57,15 @@ export default function ProjectCard({ title, description, image, category, index
     setIsHovered(false)
   }
 
+  const Wrapper: any = internalHref ? MotionLink : motion.a
+
   return (
-    <motion.a
-      ref={cardRef}
-      href={externalUrl}
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label={`${title} (${category}), opens in a new tab`}
+    <Wrapper
+      ref={cardRef as any}
+      href={internalHref ?? externalUrl}
+      {...(internalHref
+        ? { "aria-label": `${title} (${category}), read the case study` }
+        : { target: "_blank", rel: "noopener noreferrer", "aria-label": `${title} (${category}), opens in a new tab` })}
       className="relative block overflow-hidden rounded-lg cursor-pointer group"
       initial={{ opacity: 0, y: 50 }}
       whileInView={{ opacity: 1, y: 0 }}
@@ -114,7 +120,7 @@ export default function ProjectCard({ title, description, image, category, index
             transition={{ duration: 0.3 }}
           >
             {title}
-            {isHovered && <ExternalLink className="h-4 w-4 mt-1.5 shrink-0" />}
+            {isHovered && (internalHref ? <ArrowUpRight className="h-4 w-4 mt-1.5 shrink-0" aria-hidden="true" /> : <ExternalLink className="h-4 w-4 mt-1.5 shrink-0" />)}
           </motion.h3>
           <motion.p
             className="text-sm leading-5 text-gray-300 h-[3.75rem] overflow-hidden line-clamp-3"
@@ -129,7 +135,7 @@ export default function ProjectCard({ title, description, image, category, index
           </motion.p>
         </motion.div>
       </div>
-    </motion.a>
+    </Wrapper>
   )
 }
 

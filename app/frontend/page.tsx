@@ -6,6 +6,10 @@ import { motion, useScroll, useTransform } from "framer-motion"
 import PageHeader from "@/components/page-header"
 import ProjectsGrid from "@/components/projects-grid"
 import type { Project } from "@/components/projects-grid"
+import JsonLd from "@/components/json-ld"
+import { SECTION_PAGES, sectionJsonLd } from "@/lib/seo"
+
+const sectionPage = SECTION_PAGES.find((p) => p.path === "/frontend")!
 
 export default function FrontendPage() {
   const containerRef = useRef<HTMLDivElement>(null)
@@ -24,6 +28,7 @@ export default function FrontendPage() {
       image: "/images/smarterhomeph.jpg",
       category: "Web Developer",
       externalUrl: "https://smarterhomeph.vercel.app",
+      internalHref: "/frontend/smarterhomeph",
     },
     {
       id: 1,
@@ -32,6 +37,7 @@ export default function FrontendPage() {
       image: "/images/Tech News.png",
       category: "Founder & Developer",
       externalUrl: "https://fewmacslatr-phi.vercel.app/",
+      internalHref: "/frontend/fewmacslatr",
     },
     {
       id: 2,
@@ -40,6 +46,7 @@ export default function FrontendPage() {
       image: "/images/saas.png",
       category: "React & TypeScript",
       externalUrl: "https://order-pos.vercel.app/",
+      internalHref: "/frontend/saas-order-pos",
     },
     {
       id: 3,
@@ -48,6 +55,7 @@ export default function FrontendPage() {
       image: "/images/blog.png",
       category: "Next.js & Framer Motion",
       externalUrl: "https://youtube-indol-two.vercel.app/",
+      internalHref: "/frontend/blog-website",
     },
     {
       id: 4,
@@ -56,6 +64,7 @@ export default function FrontendPage() {
       image: "/images/socialscheduler.png",
       category: "Founder & Developer",
       externalUrl: "https://chiyusocial.com",
+      internalHref: "/frontend/chiyu-social",
     },
     {
       id: 5,
@@ -64,11 +73,13 @@ export default function FrontendPage() {
       image: "/images/ecommerce.png",
       category: "Shopify Developer",
       externalUrl: "https://petcareland.com/",
+      internalHref: "/frontend/petcareland",
     },
   ]
 
   return (
     <div ref={containerRef} className="relative min-h-screen bg-black text-white">
+      <JsonLd data={sectionJsonLd(sectionPage)} />
       <motion.div className="fixed inset-0 z-0 opacity-50 pointer-events-none" style={{ y: backgroundY }}>
         <div className="absolute inset-0 bg-gradient-to-b from-black/0 to-black/100"></div>
         <div className="absolute inset-0 bg-[linear-gradient(to_right,_rgba(255,255,255,0.05)_1px,_transparent_1px),_linear-gradient(to_bottom,_rgba(255,255,255,0.05)_1px,_transparent_1px)] bg-[size:40px_40px]"></div>
