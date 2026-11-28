@@ -113,6 +113,17 @@ export const personJsonLd = {
     "Video editing",
   ],
   sameAs: SOCIAL_LINKS,
+  makesOffer: [
+    "Web development",
+    "Shopify and e-commerce store development",
+    "SEO and digital marketing",
+    "Copywriting",
+    "Video editing",
+    "UI/UX design",
+  ].map((name) => ({
+    "@type": "Offer",
+    itemOffered: { "@type": "Service", name, provider: { "@id": `${SITE_URL}/#person` } },
+  })),
 }
 
 export const websiteJsonLd = {

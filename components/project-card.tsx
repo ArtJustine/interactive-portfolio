@@ -16,7 +16,7 @@ interface ProjectCardProps {
 }
 
 export default function ProjectCard({ title, description, image, category, index, externalUrl }: ProjectCardProps) {
-  const cardRef = useRef<HTMLDivElement>(null)
+  const cardRef = useRef<HTMLAnchorElement>(null)
   const [isHovered, setIsHovered] = useState(false)
 
   // Mouse position for parallax effect
@@ -35,7 +35,7 @@ export default function ProjectCard({ title, description, image, category, index
   const translateY = useTransform(smoothMouseY, [-100, 100], [5, -5])
 
   // Handle mouse move for parallax effect
-  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+  const handleMouseMove = (e: React.MouseEvent<HTMLAnchorElement>) => {
     if (!cardRef.current) return
 
     const rect = cardRef.current.getBoundingClientRect()
@@ -53,16 +53,14 @@ export default function ProjectCard({ title, description, image, category, index
     setIsHovered(false)
   }
 
-  const handleClick = () => {
-    if (externalUrl) {
-      window.open(externalUrl, "_blank", "noopener,noreferrer")
-    }
-  }
-
   return (
-    <motion.div
+    <motion.a
       ref={cardRef}
-      className="relative overflow-hidden rounded-lg cursor-pointer group"
+      href={externalUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`${title} (${category}), opens in a new tab`}
+      className="relative block overflow-hidden rounded-lg cursor-pointer group"
       initial={{ opacity: 0, y: 50 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
@@ -70,7 +68,6 @@ export default function ProjectCard({ title, description, image, category, index
       onMouseMove={handleMouseMove}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={handleMouseLeave}
-      onClick={handleClick}
       style={{
         rotateX,
         rotateY,
@@ -89,7 +86,7 @@ export default function ProjectCard({ title, description, image, category, index
         >
           <Image
             src={image || "/placeholder.svg"}
-            alt={title}
+            alt={`${title}, ${category} project by Art Gonzales`}
             fill
             className="object-cover transition-transform duration-700"
           />
@@ -132,7 +129,7 @@ export default function ProjectCard({ title, description, image, category, index
           </motion.p>
         </motion.div>
       </div>
-    </motion.div>
+    </motion.a>
   )
 }
 

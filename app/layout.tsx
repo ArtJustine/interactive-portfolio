@@ -75,7 +75,7 @@ export default function RootLayout({
         <JsonLd data={personJsonLd} />
         <JsonLd data={websiteJsonLd} />
         <MainNav />
-        {children}
+        <main id="main-content">{children}</main>
         {/* </ThemeProvider> */}
       </body>
     </html>

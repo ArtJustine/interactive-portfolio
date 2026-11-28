@@ -113,8 +113,8 @@ export default function Home() {
       link: "/e-commerce",
     },
     {
-      title: "Digital Marketing",
-      description: "Crafting intuitive user experiences and visually stunning interfaces that engage and delight.",
+      title: "Digital Marketing & SEO",
+      description: "Driving organic traffic with keyword research, on-page SEO, link building, content marketing and paid campaigns.",
       icon: "💼",
       color: "from-purple-500 to-pink-500",
       link: "/marketing",
@@ -135,7 +135,7 @@ export default function Home() {
     },
     {
       title: "UI/UX Design",
-      description: "Crafting intuitive user experiences and visually stunning interfaces that engage and delight.",
+      description: "Designing intuitive layouts, web mockups and clean interfaces that are easy to use and good to look at.",
       icon: "🎨",
       color: "from-purple-500 to-pink-500",
       link: "/design",
@@ -171,7 +171,7 @@ export default function Home() {
     {
       date: "2021 - 2022",
       title: "UI Designer & Social Media Manager",
-      company: "Hilton Dental Austalia",
+      company: "Hilton Dental Australia",
       description:
         "Create, edit, and schedule engaging social media content for Facebook, Instagram, TikTok, and YouTube, while analyzing performance metrics to optimize future campaigns.",
       color: "bg-red-500 bg-opacity-20 text-red-300",
@@ -422,7 +422,7 @@ export default function Home() {
                 variant="outline"
                 className="relative rounded-full border-2 border-white text-white hover:text-white hover:bg-transparent 
                 transition-all transform hover:scale-105 group mt-4"
-                onClick={() => window.open("/artgonzales.pdf", "_blank")}
+                onClick={() => window.open("/artgonzales.pdf", "_blank", "noopener,noreferrer")}
               >
                 <span className="relative z-10 flex items-center group-hover:text-white">
                   Download CV{" "}
