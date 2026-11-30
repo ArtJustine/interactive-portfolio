@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import type { ProjectPageData } from "@/lib/projects"
+import { SECTION_LABELS, projectPath, type ProjectPageData } from "@/lib/projects"
 
 export const SITE_URL = "https://artgonzales.dev"
 export const SITE_NAME = "Art Gonzales"
@@ -164,7 +164,7 @@ export function sectionJsonLd(page: SectionPage) {
 }
 
 export function projectJsonLd(project: ProjectPageData) {
-  const url = `${SITE_URL}/frontend/${project.slug}`
+  const url = `${SITE_URL}${projectPath(project)}`
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -193,7 +193,7 @@ export function projectJsonLd(project: ProjectPageData) {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-          { "@type": "ListItem", position: 2, name: "Web Development", item: `${SITE_URL}/frontend` },
+          { "@type": "ListItem", position: 2, name: SECTION_LABELS[project.section], item: `${SITE_URL}/${project.section}` },
           { "@type": "ListItem", position: 3, name: project.name, item: url },
         ],
       },
@@ -206,5 +206,29 @@ export function projectJsonLd(project: ProjectPageData) {
         })),
       },
     ],
+  }
+}
+
+export function projectMetadata(project: ProjectPageData): Metadata {
+  const path = projectPath(project)
+  return {
+    title: { absolute: `${project.metaTitle} | ${SITE_NAME}` },
+    description: project.metaDescription,
+    keywords: project.keywords,
+    alternates: { canonical: path },
+    openGraph: {
+      type: "article",
+      url: path,
+      siteName: SITE_NAME,
+      title: `${project.metaTitle} | ${SITE_NAME}`,
+      description: project.metaDescription,
+      images: [{ url: project.image, alt: project.imageAlt }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${project.metaTitle} | ${SITE_NAME}`,
+      description: project.metaDescription,
+      images: [project.image || DEFAULT_OG_IMAGE],
+    },
   }
 }

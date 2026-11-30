@@ -6,6 +6,10 @@ import { motion, useScroll, useTransform } from "framer-motion"
 import PageHeader from "@/components/page-header"
 import ProjectsGrid from "@/components/projects-grid"
 import type { Project } from "@/components/projects-grid"
+import JsonLd from "@/components/json-ld"
+import { SECTION_PAGES, sectionJsonLd } from "@/lib/seo"
+
+const sectionPage = SECTION_PAGES.find((p) => p.path === "/e-commerce")!
 
 export default function EcommercePage() {
   const containerRef = useRef<HTMLDivElement>(null)
@@ -23,6 +27,7 @@ export default function EcommercePage() {
       image: "/images/lets-go-cornhole.jpg",
       category: "Shopify Developer",
       externalUrl: "https://g6najf-1t.myshopify.com",
+      internalHref: "/e-commerce/lets-go-cornhole",
     },
     {
       id: 1,
@@ -31,6 +36,7 @@ export default function EcommercePage() {
       image: "/images/ecommerce.png",
       category: "Shopify Developer",
       externalUrl: "https://maisonpets.nl/",
+      internalHref: "/e-commerce/maisonpets-nl",
     },
     {
       id: 2,
@@ -76,6 +82,7 @@ export default function EcommercePage() {
 
   return (
     <div ref={containerRef} className="relative min-h-screen bg-black text-white">
+      <JsonLd data={sectionJsonLd(sectionPage)} />
       <motion.div className="fixed inset-0 z-0 opacity-50 pointer-events-none" style={{ y: backgroundY }}>
         <div className="absolute inset-0 bg-gradient-to-b from-black/0 to-black/100"></div>
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_theme(colors.amber.500/30)_0,_transparent_70%)]"></div>

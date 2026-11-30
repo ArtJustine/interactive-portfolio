@@ -14,8 +14,16 @@ export interface ProjectService {
   experience: string
 }
 
+export type ProjectSection = "frontend" | "e-commerce"
+
+export const SECTION_LABELS: Record<ProjectSection, string> = {
+  frontend: "Web Development",
+  "e-commerce": "E-Commerce",
+}
+
 export interface ProjectPageData {
   slug: string
+  section: ProjectSection
   /** Card title, also the brand name used in copy */
   name: string
   image: string
@@ -63,6 +71,7 @@ const COMMON_FAQ_REMOTE: ProjectFaq = {
 export const PROJECT_PAGES: ProjectPageData[] = [
   {
     slug: "smarterhomeph",
+    section: "frontend",
     name: "Smarter Home PH",
     image: "/images/smarterhomeph.jpg",
     imageAlt: "Smarter Home PH website, a smart home installer site for Pampanga, Tarlac and Bulacan",
@@ -141,6 +150,7 @@ export const PROJECT_PAGES: ProjectPageData[] = [
   },
   {
     slug: "fewmacslatr",
+    section: "frontend",
     name: "Few Macs Latr",
     image: "/images/Tech News.png",
     imageAlt: "Few Macs Latr, an independent Apple news website built with Next.js",
@@ -219,6 +229,7 @@ export const PROJECT_PAGES: ProjectPageData[] = [
   },
   {
     slug: "saas-order-pos",
+    section: "frontend",
     name: "SaaS Order POS",
     image: "/images/saas.png",
     imageAlt: "SaaS Order POS web app for monitoring restaurant orders and upsells, built with React and TypeScript",
@@ -296,6 +307,7 @@ export const PROJECT_PAGES: ProjectPageData[] = [
   },
   {
     slug: "blog-website",
+    section: "frontend",
     name: "Blog Website",
     image: "/images/blog.png",
     imageAlt: "Smart home blog website built with Next.js and Framer Motion, with news, deals and video sections",
@@ -374,6 +386,7 @@ export const PROJECT_PAGES: ProjectPageData[] = [
   },
   {
     slug: "chiyu-social",
+    section: "frontend",
     name: "Chiyu Social",
     image: "/images/socialscheduler.png",
     imageAlt: "Chiyu Social, a social media scheduler and manager for creators and teams",
@@ -452,6 +465,7 @@ export const PROJECT_PAGES: ProjectPageData[] = [
   },
   {
     slug: "petcareland",
+    section: "frontend",
     name: "PetCareLand",
     image: "/images/ecommerce.png",
     imageAlt: "PetCareLand pet website, with Shopify development, product updates and Meta ads by Art Gonzales",
@@ -530,10 +544,177 @@ export const PROJECT_PAGES: ProjectPageData[] = [
       },
       COMMON_FAQ_REMOTE,
     ],
-    related: ["smarterhomeph", "fewmacslatr", "blog-website"],
+    related: ["maisonpets-nl", "lets-go-cornhole", "smarterhomeph"],
+  },
+  {
+    slug: "lets-go-cornhole",
+    section: "e-commerce",
+    name: "Let's Go Cornhole",
+    image: "/images/lets-go-cornhole.jpg",
+    imageAlt: "Let's Go Cornhole Shopify store selling custom cornhole patches, pouches, poker gear and jerseys",
+    liveUrl: "https://g6najf-1t.myshopify.com",
+    liveLabel: "Visit the Shopify store",
+    role: "Shopify developer",
+    projectType: "Shopify store build for an Amazon brand",
+    metaTitle: "Shopify Developer: Build a Shopify Store from Amazon",
+    metaDescription:
+      "How I built a Shopify store for Let's Go Cornhole, based on the brand's Amazon storefront, with clear collections, best sellers, reviews and search-friendly product pages.",
+    keywords: [
+      "Shopify developer",
+      "hire Shopify developer",
+      "Amazon to Shopify store",
+      "Shopify store setup",
+      "Shopify store for Amazon sellers",
+      "ecommerce website developer",
+    ],
+    h1: "Shopify Store Development for an Amazon Brand: Let's Go Cornhole",
+    intro:
+      "Let's Go Cornhole sells custom cornhole patches and gear, including the Original Patch Pouch. They already had an Amazon Brand Store and wanted a Shopify store of their own to match. I built it from their Amazon storefront, kept the structure simple for shoppers, and set it up so the products can be found on Google.",
+    stack: ["Shopify", "Collections and product pages", "Search-friendly structure", "Responsive design"],
+    whatIDid: [
+      {
+        title: "Collections that match how people shop",
+        body: "Patches for cornhole and pickleball, pouches and carriers, poker gear, coins and tokens, jerseys and apparel, accessories and gifts. Shoppers find what they want in a click or two.",
+      },
+      {
+        title: "Best sellers up front",
+        body: "The homepage leads with top products and clear prices, from patches around $6.49 to jerseys near $30, so first-time visitors see what the brand is about right away.",
+      },
+      {
+        title: "A hero product with its own spotlight",
+        body: "The Original Patch Pouch gets a dedicated section that explains what it holds and how it works, which helps the product that sets the brand apart.",
+      },
+      {
+        title: "Social proof from real customers",
+        body: "5-star testimonials from Etsy and Amazon buyers, plus a photo section tagged #letsgocornhole, so the store has trust built in from day one.",
+      },
+      {
+        title: "Everything a store needs to take orders",
+        body: "Search, cart and account access, an email signup for new drops, and linked Shipping, Return, Privacy, Terms, About and Contact pages. Shop Pay, Apple Pay and Google Pay are available at checkout.",
+      },
+    ],
+    services: [
+      { name: "Shopify store development", experience: SINCE.shopify },
+      { name: "Moving an Amazon storefront to Shopify", experience: "E-commerce since 2021" },
+      { name: "Product pages and descriptions", experience: SINCE.writing },
+      { name: "On-page SEO for stores", experience: SINCE.seo },
+    ],
+    lookingFor: {
+      heading: "Selling on Amazon and want your own Shopify store?",
+      body: "If your products live on Amazon or Etsy, your own store gives you a place that you control, with your branding, your email list and your product pages. I build Shopify stores from existing listings and storefronts, and I write the product pages so they are ready for search. I am a freelance Shopify developer in the Philippines.",
+    },
+    faqs: [
+      {
+        q: "Can you build a Shopify store from my Amazon storefront?",
+        a: "Yes. I use your Amazon Brand Store and listings as the starting point, then organize products into clear collections, set up product pages and rewrite titles and descriptions for search. I do not just copy and paste, because Amazon copy is written for Amazon.",
+      },
+      {
+        q: "Why have a Shopify store if I already sell on Amazon or Etsy?",
+        a: "A Shopify store gives you your own branding, your own customer emails and a site you control. Marketplaces are still great for finding new buyers, so many brands run both. I can help you decide how much effort each deserves.",
+      },
+      {
+        q: "Will the store be set up for SEO?",
+        a: "Yes. I build with a clean collection structure, clear page titles and descriptions and product pages written for search. No one can guarantee rankings, but a store built this way has a real chance of getting found.",
+      },
+      {
+        q: "How much does a Shopify store cost and how long does it take?",
+        a: "It depends on how many products you have, how much custom design you want and whether you need extras like bundles or apps. Send me your store link or product list and I will give you a scope, price and timeline before we start.",
+      },
+      COMMON_FAQ_HOW_LONG,
+      COMMON_FAQ_REMOTE,
+    ],
+    related: ["maisonpets-nl", "petcareland", "smarterhomeph"],
+  },
+  {
+    slug: "maisonpets-nl",
+    section: "e-commerce",
+    name: "MaisonPets NL",
+    image: "/images/ecommerce.png",
+    imageAlt: "MaisonPets NL, a Dutch Shopify pet shop for dogs and cats",
+    liveUrl: "https://maisonpets.nl/",
+    liveLabel: "Visit MaisonPets NL",
+    role: "Shopify developer",
+    timeline: "January 2026 to August 2026",
+    projectType: "Dutch and German Shopify store",
+    metaTitle: "Shopify Developer for Dutch and German Online Stores",
+    metaDescription:
+      "How I built and maintained the MaisonPets NL Shopify store for the Dutch and German markets, kept it SEO and AI-search ready, and refreshed collections for EU seasons.",
+    keywords: [
+      "Shopify developer",
+      "Shopify developer Netherlands",
+      "Dutch Shopify store",
+      "Shopify SEO",
+      "multi-market Shopify store",
+      "hire Shopify developer",
+    ],
+    h1: "Shopify Developer for a Dutch and German Online Store: MaisonPets NL",
+    intro:
+      "MaisonPets NL is a Dutch online pet shop for dogs and cats. From January to August 2026 I built and maintained its Shopify store for both the Dutch and German markets. I kept it ready for Google and AI search, and I refreshed collection, product and pillar pages whenever the EU holiday season changed.",
+    stack: ["Shopify", "SEO and GEO (AI search) setup", "Seasonal collection management"],
+    whatIDid: [
+      {
+        title: "Built and maintained the store for NL and DE",
+        body: "One Shopify store serving two markets, with content, collections and product pages that make sense for Dutch and German shoppers.",
+      },
+      {
+        title: "A collection structure shoppers can follow",
+        body: "Separate dog and cat sections, each broken into categories like Play and Challenge, Walks and On the Go, Sleep and Comfort, Grooming and Food and Drink, plus New, Holidays and a Tips and Advice blog.",
+      },
+      {
+        title: "SEO and GEO ready",
+        body: "Pages are structured so Google can read them, and so AI search tools can pull clear answers from them. That means tidy titles, descriptions, headings and helpful pillar content.",
+      },
+      {
+        title: "Seasonal refreshes",
+        body: "I updated collection, product and pillar pages for EU holidays and seasons, such as the Holidays collection with dog and cat gift sets, so the store always matches what shoppers are looking for.",
+      },
+      {
+        title: "A store set up for Dutch buyers",
+        body: "The shop uses local payment methods like iDEAL, Klarna and Bancontact, shows delivery times and free shipping in NL and BE, and offers 30-day returns. These details build trust, and they matter more than a flashy theme.",
+      },
+    ],
+    services: [
+      { name: "Shopify store development and maintenance", experience: SINCE.shopify },
+      { name: "SEO and AI-search (GEO) setup", experience: SINCE.seo },
+      { name: "Seasonal collection and content updates", experience: SINCE.shopify },
+      { name: "Multi-market (NL and DE) store management", experience: "January to August 2026" },
+    ],
+    lookingFor: {
+      heading: "Need a Shopify developer for an EU or multi-market store?",
+      body: "Selling in more than one country means more than translating a theme. You need the right collections, local payment options, clear delivery details and content that matches each market's holidays. I build and maintain Shopify stores like this, and I keep them search-ready. I work as a freelance Shopify developer from the Philippines.",
+    },
+    faqs: [
+      {
+        q: "Can you build and manage a Shopify store for the Dutch or German market?",
+        a: "Yes. I did exactly that for MaisonPets NL, covering both the Dutch and German markets. I handle the store structure, product pages and content, and the details that local shoppers expect.",
+      },
+      {
+        q: "What does SEO and GEO ready mean?",
+        a: "SEO is getting found on Google. GEO means being easy for AI search tools to read and quote. In practice both rely on the same basics: clear structure, good titles and descriptions, helpful content and accurate product information.",
+      },
+      {
+        q: "Can you keep my store updated for holidays and seasons?",
+        a: "Yes. For MaisonPets NL I refreshed collection, product and pillar pages for EU holiday and seasonal changes. I can do the same on a monthly basis or as needed.",
+      },
+      {
+        q: "How long did you work on MaisonPets NL?",
+        a: "I worked on it from January 2026 to August 2026, about eight months. For your store, I will give you a clear estimate once I know the number of products and markets.",
+      },
+      {
+        q: "How much does it cost to hire a Shopify developer for ongoing work?",
+        a: "It depends on whether you need a one-time build, monthly maintenance or both. Tell me what you need and how often, and I will give you a clear price before we start.",
+      },
+      COMMON_FAQ_HOW_LONG,
+      COMMON_FAQ_REMOTE,
+    ],
+    related: ["lets-go-cornhole", "petcareland", "fewmacslatr"],
   },
 ]
 
-export function getProject(slug: string) {
-  return PROJECT_PAGES.find((p) => p.slug === slug)
+export function getProject(slug: string, section?: ProjectSection) {
+  return PROJECT_PAGES.find((p) => p.slug === slug && (!section || p.section === section))
+}
+
+export function projectPath(p: Pick<ProjectPageData, "slug" | "section">) {
+  return `/${p.section}/${p.slug}`
 }

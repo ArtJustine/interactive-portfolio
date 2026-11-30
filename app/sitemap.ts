@@ -14,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     })),
     ...PROJECT_PAGES.map((project) => ({
-      url: `${SITE_URL}/frontend/${project.slug}`,
+      url: `${SITE_URL}/${project.section}/${project.slug}`,
       lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.7,
