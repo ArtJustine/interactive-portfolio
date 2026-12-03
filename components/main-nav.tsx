@@ -49,6 +49,7 @@ export default function MainNav() {
     { name: "Copywriting", href: "/copywriting" },
     { name: "Video Editing", href: "/video-editing" },
     { name: "UI/UX Design", href: "/design" },
+    { name: "Blog", href: "/blog" },
     { name: "Contact", href: "/#contact", className: "mt-12" }, // Added mt-8 for extra spacing
     { name: "Download CV", href: "#", isDownloadCV: true },
   ]

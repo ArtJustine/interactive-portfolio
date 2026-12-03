@@ -57,6 +57,13 @@ export const SECTION_PAGES: SectionPage[] = [
       "Video editing, motion graphics and sound design for YouTube, social media and brand videos by Art Gonzales.",
   },
   {
+    path: "/blog",
+    name: "Blog",
+    title: "Blog on Websites, SEO and Content",
+    description:
+      "Art Gonzales writes plain advice on websites, SEO, local SEO and content for small business owners.",
+  },
+  {
     path: "/design",
     name: "UI/UX Design",
     title: "UI/UX and Graphic Design",
