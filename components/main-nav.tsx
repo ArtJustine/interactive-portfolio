@@ -49,8 +49,8 @@ export default function MainNav() {
     { name: "Copywriting", href: "/copywriting" },
     { name: "Video Editing", href: "/video-editing" },
     { name: "UI/UX Design", href: "/design" },
-    { name: "Blog", href: "/blog" },
     { name: "Contact", href: "/#contact", className: "mt-12" }, // Added mt-8 for extra spacing
+    { name: "Blog", href: "/blog" },
     { name: "Download CV", href: "#", isDownloadCV: true },
   ]
 
@@ -102,13 +102,13 @@ export default function MainNav() {
       <AnimatePresence>
         {isOpen && (
           <motion.div
-            className="fixed inset-0 bg-black/95 backdrop-blur-md z-40 flex flex-col justify-center overflow-hidden mt-16 md:mt-0"
+            className="fixed inset-0 bg-black/95 backdrop-blur-md z-40 flex flex-col overflow-y-auto overscroll-contain mt-16 md:mt-0"
             initial="closed"
             animate="open"
             exit="closed"
             variants={menuVariants}
           >
-            <div className="container mx-auto px-6 flex flex-col md:flex-row justify-between items-start md:items-center h-full">
+            <div className="container mx-auto px-6 flex flex-col md:flex-row justify-between items-start md:items-center min-h-full shrink-0">
               <motion.nav className="flex flex-col space-y-8 py-8 md:py-0" variants={itemVariants}>
                 <ul className="space-y-6">
                   {navItems.map((item, index) => {
