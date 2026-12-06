@@ -13,6 +13,71 @@ export interface Post {
 // Newest first.
 export const POSTS: Post[] = [
   {
+    slug: "find-my-business-on-chatgpt",
+    title: "I Tried to Find My Business on ChatGPT. It Didn't Show Up.",
+    description: "Can ChatGPT find my business? I checked mine, it didn't show up, and here's how I plan to build the proof around it.",
+    date: "2026-12-06",
+    cover: "/blog/find-my-business-on-chatgpt.jpg",
+    body: `I build websites for a living. So I assumed that if I put up a proper site for my own business, people and search tools would find it.
+
+Then I searched for Smarter Home PH on ChatGPT, and it didn't show up.
+
+Honestly, that worried me a lot. If someone in Pampanga asks an AI for help with a smart home and my business isn't there, I may never know I lost that customer.
+
+## Can ChatGPT find my business?
+
+Maybe. ChatGPT can search the web, but it needs enough clear and consistent public information to understand who you are. There's no trick that forces it to mention you.
+
+To check yours, try these in a new chat with search turned on:
+
+- **Your name:** "What is [business name]?"
+- **Your service and area:** "Who installs smart homes in Pampanga?" Swap in your own service and city.
+- **Your sources:** open the links it cites and see which sites it trusts.
+
+Run them more than once. Answers change, so one test is only a snapshot.
+
+## What I found on my site
+
+I run my smart home business from Mabalacat City, and we serve Pampanga, Tarlac and Bulacan. [The site](https://smarterhomephilippines.com) already has service pages, area pages, FAQs, a sitemap and LocalBusiness schema. Nothing in robots.txt blocks the main pages.
+
+The gaps were in trust:
+
+- **No phone or address:** my business schema lists neither.
+- **No linked profiles:** the homepage doesn't link to social pages, and the schema doesn't connect to any.
+- **No reviews on the homepage:** there's a case study, but no customer voice.
+- **A crowded name:** there's an older company called Smart Home Philippines with press coverage. My guess is that it's easy to mix us up.
+
+## Proof I need to show
+
+We run our setups at home first. My Mabalacat case study covers 7 rooms, 59 automations and 3 platforms. That's real work, but it mostly lives on my own website.
+
+That's the uncomfortable part. My site saying I'm good isn't the same as other places saying it.
+
+## My plan to build authority
+
+- **Set up my Google Business Profile properly:** same name, services and service areas as the website.
+- **Add clear contact details:** on the site and in the schema.
+- **Claim my other listings:** Bing Places, Apple Business Connect and Facebook, all matching.
+- **Ask for honest reviews:** from real customers, with no scripts and no fake ones.
+- **Earn local mentions:** builders, suppliers, local directories and community pages.
+- **Publish what I actually test:** real installs, real problems and what I'd do differently.
+- **Check monthly:** same ChatGPT questions, plus Google Search Console.
+
+## What about ChatGPT's Business Hub?
+
+OpenAI opened business profile claims in beta in November 2026. [According to Forbes](https://www.forbes.com/sites/neha-mehra/2026/11/20/how-to-claim-your-business-in-chatgpt-and-get-found-across-ai-search/), online businesses have wider access, but local stores and restaurants can only claim an existing US listing for now. So for a local business here in the Philippines, I wouldn't wait on it. The basics come first.
+
+## The honest limit
+
+I can't promise any of this will get me mentioned. Nobody can. But clear information, matching listings and real reviews help customers even if ChatGPT never says my name.
+
+## My verdict
+
+Building the website was the start. Now I have to earn the proof around it.
+
+Have you asked ChatGPT about your business yet? What did it say? If you want help checking, take a look at my [SEO and marketing services](/marketing).`,
+  },
+  {
     slug: "google-business-profile-holiday-hours",
     title: "Google Business Profile Holiday Hours: A Quick Checklist",
     description: "Set your Google Business Profile holiday hours, then fix your website and other listings so Christmas and New Year customers see the right times.",
