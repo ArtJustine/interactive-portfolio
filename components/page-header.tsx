@@ -4,7 +4,7 @@ import { motion } from "framer-motion"
 
 interface PageHeaderProps {
   title: string
-  subtitle: string
+  subtitle?: string
   intro?: string
 }
 
@@ -28,6 +28,7 @@ export default function PageHeader({ title, subtitle, intro }: PageHeaderProps) 
         >
           {title}
         </motion.h1>
+        {subtitle && (
         <motion.p
           className="text-lg md:text-xl text-gray-300"
           initial={{ opacity: 0, y: 20 }}
@@ -36,7 +37,8 @@ export default function PageHeader({ title, subtitle, intro }: PageHeaderProps) 
         >
           {subtitle}
         </motion.p>
-        {intro && <p className="mt-5 text-base leading-7 text-gray-400">{intro}</p>}
+        )}
+        {intro && <p className="text-base md:text-lg leading-7 text-gray-300">{intro}</p>}
       </motion.div>
     </section>
   )

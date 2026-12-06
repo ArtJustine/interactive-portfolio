@@ -19,7 +19,7 @@ export default function CopywritingPage() {
         {
             id: 5,
             title: "Few Macs Latr",
-            description: "",
+            description: "Apple news and blog writing for my own site.",
             image: "/images/cards/cp-fewmacs.jpg",
             category: "Blog & News Writer",
             externalUrl: "https://fewmacslatr.com",
@@ -27,7 +27,7 @@ export default function CopywritingPage() {
         {
             id: 1,
             title: "High-Conversion VSL",
-            description: "A persuasive Video Sales Letter script crafted to hook audiences and drive direct-response sales.",
+            description: "A video sales letter script written to hook viewers and drive action.",
             image: "/images/cards/cp-vsl.jpg",
             category: "VSL",
             externalUrl: "https://docs.google.com/document/d/1nuPgXY8hcb0naLmtc6Ri8kzAswZM4wlFheoUPUoBhb8/edit?usp=sharing",
@@ -35,7 +35,7 @@ export default function CopywritingPage() {
         {
             id: 2,
             title: "Flavour Blaster",
-            description: "",
+            description: "E-commerce copy for a hospitality equipment brand.",
             image: "/images/cards/cp-flavour.jpg",
             category: "E-commerce Copywriter",
             externalUrl: "https://flavourblaster.com/",
@@ -43,7 +43,7 @@ export default function CopywritingPage() {
         {
             id: 3,
             title: "Growth Lab Inc",
-            description: "Thought leadership pieces and professional articles designed to build brand authority on LinkedIn.",
+            description: "LinkedIn articles written to build brand authority.",
             image: "/images/cards/cp-growthlab.jpg",
             category: "LinkedIn Content Writer",
             externalUrl: "https://www.linkedin.com/company/growth-lab-inc/posts/?feedView=articles",
@@ -51,7 +51,7 @@ export default function CopywritingPage() {
         {
             id: 4,
             title: "PetCareLand",
-            description: "Sales-driven product descriptions and website copy for a leading pet care e-commerce platform.",
+            description: "Product descriptions and website copy for a pet care store.",
             image: "/images/cards/cp-petcare.jpg",
             category: "E-commerce Copywriter",
             externalUrl: "https://petcareland.com/",
@@ -68,7 +68,6 @@ export default function CopywritingPage() {
             <div className="relative z-10 pt-24">
                 <PageHeader
                     title="Freelance SEO Copywriter in the Philippines"
-                    subtitle="Website copy, blog articles, product descriptions and video sales letters."
                     intro="With over 10 years of storytelling and blog writing, I write in plain language that sounds like a real person. Each piece is shaped around what your readers search for and what you want them to do next."
                 />
                 <ProjectsGrid projects={copywritingProjects} />

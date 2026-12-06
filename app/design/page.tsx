@@ -19,7 +19,7 @@ export default function DesignPage() {
     {
       id: 4,
       title: "Aspire Express",
-      description: "",
+      description: "Website design for a Canadian cash-for-cars business, built to bring in leads.",
       image: "/images/cards/ds-aspire.jpg",
       category: "Web Designer",
       externalUrl: "https://aspire-express.vercel.app",
@@ -27,7 +27,7 @@ export default function DesignPage() {
     {
       id: 1,
       title: "Mobile App UI Design",
-      description: "Complete user interface design for a fitness tracking mobile application",
+      description: "Mobile screens for a focus assistant app concept.",
       image: "/images/cards/ds-mobile.jpg",
       category: "Mobile App Design",
       externalUrl: "https://dribbble.com/shots/25847898-Focus-Assistant-App",
@@ -35,7 +35,7 @@ export default function DesignPage() {
     {
       id: 2,
       title: "Website Redesign",
-      description: "Modern redesign of an e-commerce platform focusing on user experience",
+      description: "A smart home website design concept with a clearer, simpler layout.",
       image: "/images/cards/ds-redesign.jpg",
       category: "Web Design",
       externalUrl: "https://dribbble.com/shots/25847571-Smarter-Home",
@@ -43,7 +43,7 @@ export default function DesignPage() {
     {
       id: 3,
       title: "Brand Identity System",
-      description: "Comprehensive brand identity including logo, color palette, and guidelines",
+      description: "Visual design concept for the Clark Air Base School website.",
       image: "/images/cards/ds-brand.jpg",
       category: "Branding",
       externalUrl: "https://dribbble.com/shots/25847576-Clark-Air-Base-School",
@@ -85,7 +85,6 @@ export default function DesignPage() {
       <div className="relative z-10 pt-24">
         <PageHeader
           title="Freelance UI/UX Designer for Websites and Apps"
-          subtitle="Clear layouts for websites, mobile apps and brands that people can use right away."
           intro="I design with the build in mind, since I'm also a web developer. You get screens that are easy to follow on phones and desktops, consistent visuals and a smoother handoff from design to a working site."
         />
         {/* Icon row */}
