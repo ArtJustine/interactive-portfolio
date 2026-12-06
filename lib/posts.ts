@@ -17,7 +17,7 @@ export const POSTS: Post[] = [
     title: "I Tried to Find My Business on ChatGPT. It Didn't Show Up.",
     description: "Can ChatGPT find my business? I checked mine, it didn't show up, and here's how I plan to build the proof around it.",
     date: "2026-12-06",
-    cover: "/blog/find-my-business-on-chatgpt.jpg",
+    cover: "/blog/find-my-business-on-chatgpt-cover.jpg",
     body: `I build websites for a living. So I assumed that if I put up a proper site for my own business, people and search tools would find it.
 
 Then I searched for Smarter Home PH on ChatGPT, and it didn't show up.
