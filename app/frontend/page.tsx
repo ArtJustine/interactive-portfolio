@@ -25,7 +25,7 @@ export default function FrontendPage() {
       id: 6,
       title: "Smarter Home PH",
       description: "",
-      image: "/images/smarterhomeph.jpg",
+      image: "/images/cards/web-smarterhome.jpg",
       category: "Web Developer",
       externalUrl: "https://smarterhomeph.vercel.app",
       internalHref: "/frontend/smarterhomeph",
@@ -34,7 +34,7 @@ export default function FrontendPage() {
       id: 1,
       title: "Few Macs Latr",
       description: "Fully responsive online store with cart functionality and payment integration",
-      image: "/images/Tech News.png",
+      image: "/images/cards/web-fewmacs.jpg",
       category: "Founder & Developer",
       externalUrl: "https://fewmacslatr-phi.vercel.app/",
       internalHref: "/frontend/fewmacslatr",
@@ -43,7 +43,7 @@ export default function FrontendPage() {
       id: 2,
       title: "SaaS Order POS",
       description: "Interactive admin dashboard with data visualization and real-time updates",
-      image: "/images/saas.png",
+      image: "/images/cards/web-pos.jpg",
       category: "React & TypeScript",
       externalUrl: "https://order-pos.vercel.app/",
       internalHref: "/frontend/saas-order-pos",
@@ -52,7 +52,7 @@ export default function FrontendPage() {
       id: 3,
       title: "Blog Website",
       description: "Creative portfolio with advanced animations and interactive elements",
-      image: "/images/blog.png",
+      image: "/images/cards/web-blog.jpg",
       category: "Next.js & Framer Motion",
       externalUrl: "https://youtube-indol-two.vercel.app/",
       internalHref: "/frontend/blog-website",
@@ -61,7 +61,7 @@ export default function FrontendPage() {
       id: 4,
       title: "Chiyu Social",
       description: "Progressive web app with offline capabilities and native-like experience",
-      image: "/images/socialscheduler.png",
+      image: "/images/cards/web-chiyu.jpg",
       category: "Founder & Developer",
       externalUrl: "https://chiyusocial.com",
       internalHref: "/frontend/chiyu-social",
@@ -70,7 +70,7 @@ export default function FrontendPage() {
       id: 5,
       title: "PetCareLand",
       description: "Pet e-commerce store with a native-app experience and smooth, responsive design",
-      image: "/images/ecommerce.png",
+      image: "/images/cards/web-petcare.jpg",
       category: "Shopify Developer",
       externalUrl: "https://petcareland.com/",
       internalHref: "/frontend/petcareland",
@@ -88,8 +88,9 @@ export default function FrontendPage() {
 
       <div className="relative z-10 pt-24">
         <PageHeader
-          title="Web Development"
-          subtitle="I develop dynamic, high-quality websites that adapt to any device and deliver seamless user experiences."
+          title="Freelance Web Developer in the Philippines"
+          subtitle="Next.js, React and Shopify websites that load fast and are easy to find."
+          intro="I've been building websites since 2019, from local business sites and news blogs to web apps. You get a mobile-friendly site with clean page structure and on-page SEO, so it looks good and gives Google clear pages to show."
         />
         {/* Icon row */}
         <div className="flex flex-wrap items-center justify-center gap-6 py-8">

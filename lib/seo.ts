@@ -24,37 +24,37 @@ export const SECTION_PAGES: SectionPage[] = [
   {
     path: "/frontend",
     name: "Web Development",
-    title: "Web Development Projects",
+    title: "Freelance Web Developer in the Philippines",
     description:
-      "Responsive Next.js, React and Shopify websites built by Art Gonzales, from tech news sites and SaaS tools to local business websites.",
+      "Hire a freelance web developer in the Philippines for fast Next.js, React and Shopify websites built with mobile users and on-page SEO in mind.",
   },
   {
     path: "/e-commerce",
     name: "E-Commerce",
-    title: "E-Commerce Store Development",
+    title: "Freelance Shopify Developer for E-Commerce Stores",
     description:
-      "Shopify and WordPress online stores built and optimized for conversions, with Meta, Google Ads and Klaviyo marketing set up.",
+      "Freelance Shopify developer in the Philippines for store builds, product pages, SEO, Meta ads, Google Ads and Klaviyo setup.",
   },
   {
     path: "/marketing",
     name: "Digital Marketing",
-    title: "Digital Marketing and SEO",
+    title: "Freelance SEO and Digital Marketing Specialist",
     description:
-      "SEO, content marketing, social media and PPC work by Art Gonzales, including local SEO for plumbing and service businesses.",
+      "Freelance SEO specialist in the Philippines for local SEO, keyword research, site audits, content marketing, social media and PPC.",
   },
   {
     path: "/copywriting",
     name: "Copywriting",
-    title: "Copywriting and Article Writing",
+    title: "Freelance SEO Copywriter in the Philippines",
     description:
-      "Video sales letters, startup articles, LinkedIn content, ecommerce copy and blog writing that reads well and ranks.",
+      "Freelance SEO copywriter in the Philippines for website copy, blog articles, ecommerce product descriptions, LinkedIn content and video sales letters.",
   },
   {
     path: "/video-editing",
     name: "Video Editing",
-    title: "Video Editing Portfolio",
+    title: "Freelance Video Editor for YouTube and Brands",
     description:
-      "Video editing, motion graphics and sound design for YouTube, social media and brand videos by Art Gonzales.",
+      "Freelance video editor in the Philippines for YouTube videos, product videos, explainers, social media clips and ads.",
   },
   {
     path: "/blog",
@@ -66,9 +66,9 @@ export const SECTION_PAGES: SectionPage[] = [
   {
     path: "/design",
     name: "UI/UX Design",
-    title: "UI/UX and Graphic Design",
+    title: "Freelance UI/UX Designer for Websites and Apps",
     description:
-      "UI/UX design, web mockups and graphic design projects by Art Gonzales, built around clear layouts and usable interfaces.",
+      "Freelance UI/UX designer in the Philippines for website design, mobile app screens, redesigns and brand visuals.",
   },
 ]
 

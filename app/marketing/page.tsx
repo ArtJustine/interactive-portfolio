@@ -19,7 +19,7 @@ export default function MarketingPage() {
       id: 7,
       title: "DeWalls Acoustic Specialties",
       description: "",
-      image: "/images/dewalls.jpg",
+      image: "/images/cards/mk-dewalls.jpg",
       category: "SEO Specialist",
       externalUrl: "https://www.de-walls.com",
     },
@@ -27,7 +27,7 @@ export default function MarketingPage() {
       id: 6,
       title: "Taylor Plumbing Wellington",
       description: "",
-      image: "/images/taylor-plumbing-wellington.jpg",
+      image: "/images/cards/mk-taylor.jpg",
       category: "SEO Specialist",
       externalUrl: "https://taylorplumbingwellington.co.nz",
     },
@@ -35,7 +35,7 @@ export default function MarketingPage() {
       id: 1,
       title: "Pawfect House",
       description: "Technical and content SEO that achieved 5 featured snippets and top rankings in competitive niches.",
-      image: "/images/seo.png",
+      image: "/images/cards/mk-pawfect.jpg",
       category: "SEO Specialist",
       externalUrl: "https://pawfecthouse.com/",
     },
@@ -43,7 +43,7 @@ export default function MarketingPage() {
       id: 2,
       title: "Hilton Dental",
       description: "Comprehensive blog and video content strategy that doubled organic traffic in just 6 months.",
-      image: "/images/creative.png",
+      image: "/images/cards/mk-hilton.jpg",
       category: "Content Marketing",
       externalUrl: "https://hiltondentalcq.com.au/",
     },
@@ -51,7 +51,7 @@ export default function MarketingPage() {
       id: 3,
       title: "Shore 360",
       description: "Strategic multi-platform campaign that increased brand engagement by 200% in 3 months.",
-      image: "/images/social.png",
+      image: "/images/cards/mk-shore.jpg",
       category: "Social Media Marketing",
       externalUrl: "https://www.shore360.com/",
     },
@@ -59,7 +59,7 @@ export default function MarketingPage() {
       id: 4,
       title: "JNO E-commerce US",
       description: "Google Ads campaign with 320% ROI, reduced cost-per-click by 40%, and expanded reach.",
-      image: "/images/ad.png",
+      image: "/images/cards/mk-jno.jpg",
       category: "PPC Advertising",
       externalUrl: "https://www.junoecommerce.com/",  
     },
@@ -67,7 +67,7 @@ export default function MarketingPage() {
       id: 5,
       title: "Affiliate & Influencer Marketing",
       description: "Built a profitable affiliate program and partnered with niche influencers to drive brand trust and conversions.",
-      image: "/images/affiliate.png",
+      image: "/images/cards/mk-affiliate.jpg",
       category: "Affiliate Marketing",
       externalUrl: "https://impact.com/",
     },
@@ -83,8 +83,9 @@ export default function MarketingPage() {
       
       <div className="relative z-10 pt-24">
         <PageHeader
-          title="Digital Marketing"
-          subtitle="Develop marketing strategies that don't just sell but create lasting relationships between brands and consumers."
+          title="Freelance SEO and Digital Marketing Specialist"
+          subtitle="Local SEO, content, social media and paid ads that help the right people find you."
+          intro="I've handled SEO since 2020, including local SEO for plumbing and service businesses. I start with keyword research and a site audit, then fix pages, publish useful content and track results, so your effort goes where customers are searching."
         />
         
         {/* Icon row */}

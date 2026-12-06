@@ -66,7 +66,7 @@ export default function ProjectCard({ title, description, image, category, index
       {...(internalHref
         ? { "aria-label": `${title} (${category}), read the case study` }
         : { target: "_blank", rel: "noopener noreferrer", "aria-label": `${title} (${category}), opens in a new tab` })}
-      className="relative block overflow-hidden rounded-lg cursor-pointer group"
+      className="relative block cursor-pointer group"
       initial={{ opacity: 0, y: 50 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
@@ -80,7 +80,7 @@ export default function ProjectCard({ title, description, image, category, index
         transformStyle: "preserve-3d",
       }}
     >
-      <div className="aspect-[4/3] relative overflow-hidden">
+      <div className="aspect-[4/3] relative overflow-hidden rounded-lg border border-white/10">
         <motion.div
           className="absolute inset-0 z-0"
           style={{
@@ -94,46 +94,28 @@ export default function ProjectCard({ title, description, image, category, index
             src={image || "/placeholder.svg"}
             alt={`${title}, ${category} project by Art Gonzales`}
             fill
-            className="object-cover transition-transform duration-700"
+            sizes="(min-width: 1024px) 360px, (min-width: 768px) 50vw, 100vw"
+            className="object-cover"
           />
-          <div className="absolute inset-0 bg-black bg-opacity-40"></div>
         </motion.div>
-
-        <motion.div
-          className="absolute inset-0 flex flex-col justify-end p-6 z-10"
-          style={{
-            z: 1,
-            transformStyle: "preserve-3d",
-            transform: "translateZ(20px)",
-          }}
-        >
-          <motion.span
-            className="text-sm font-medium px-2 py-1 rounded-full bg-white/10 backdrop-blur-sm w-fit mb-2"
-            initial={{ opacity: 0.7 }}
-            animate={{ opacity: isHovered ? 1 : 0.7 }}
-          >
-            {category}
-          </motion.span>
-          <motion.h3
-            className="text-xl font-bold mb-1 min-h-[3.5rem] leading-7 flex items-start gap-2"
-            animate={{ y: isHovered ? -5 : 0 }}
-            transition={{ duration: 0.3 }}
-          >
-            {title}
-            {isHovered && (internalHref ? <ArrowUpRight className="h-4 w-4 mt-1.5 shrink-0" aria-hidden="true" /> : <ExternalLink className="h-4 w-4 mt-1.5 shrink-0" />)}
-          </motion.h3>
+        {description && (
           <motion.p
-            className="text-sm leading-5 text-gray-300 h-[3.75rem] overflow-hidden line-clamp-3"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{
-              opacity: isHovered ? 1 : 0,
-              y: isHovered ? 0 : 20,
-            }}
+            className="absolute inset-x-0 bottom-0 z-10 bg-black/85 p-4 text-sm leading-5 text-gray-200 line-clamp-3"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: isHovered ? 1 : 0 }}
             transition={{ duration: 0.3 }}
           >
             {description}
           </motion.p>
-        </motion.div>
+        )}
+      </div>
+
+      <div className="pt-4">
+        <span className="inline-block text-sm font-medium px-2 py-1 rounded-full bg-white/10 mb-2">{category}</span>
+        <h3 className="text-xl font-bold leading-7 flex items-start gap-2">
+          {title}
+          {isHovered && (internalHref ? <ArrowUpRight className="h-4 w-4 mt-1.5 shrink-0" aria-hidden="true" /> : <ExternalLink className="h-4 w-4 mt-1.5 shrink-0" />)}
+        </h3>
       </div>
     </Wrapper>
   )

@@ -24,7 +24,7 @@ export default function EcommercePage() {
       id: 7,
       title: "Let's Go Cornhole",
       description: "",
-      image: "/images/lets-go-cornhole.jpg",
+      image: "/images/cards/ec-cornhole.jpg",
       category: "Shopify Developer",
       externalUrl: "https://g6najf-1t.myshopify.com",
       internalHref: "/e-commerce/lets-go-cornhole",
@@ -33,7 +33,7 @@ export default function EcommercePage() {
       id: 1,
       title: "MaisonPets NL",
       description: "Shopify Developer: Build and maintain Shopify stores for NL and DE marketplaces. Ensure site is SEO/GEO ready, and update collections and product pages for seasonal EU changes.",
-      image: "/images/ecommerce.png",
+      image: "/images/cards/ec-maisonpets.jpg",
       category: "Shopify Developer",
       externalUrl: "https://maisonpets.nl/",
       internalHref: "/e-commerce/maisonpets-nl",
@@ -42,7 +42,7 @@ export default function EcommercePage() {
       id: 2,
       title: "PetCareLand",
       description: "Shopify Developer & General VA: Build, optimize, and update Shopify storefront. Manage product listings, pricing, variants, and social media scheduling. Build and optimize Meta ad campaigns.",
-      image: "/petcare.webp",
+      image: "/images/cards/ec-petcare.jpg",
       category: "Shopify & Marketing VA",
       externalUrl: "https://petcareland.com/",
     },
@@ -50,7 +50,7 @@ export default function EcommercePage() {
       id: 3,
       title: "Pawfect House",
       description: "Freelance Copywriter & SEO Specialist: Monitor and analyze website performance and sales data using Google Analytics. Conduct keyword and competitor research for on-page SEO. Write high-converting product descriptions.",
-      image: "/images/seo.png",
+      image: "/images/cards/ec-pawfect.jpg",
       category: "E-Commerce Copywriter & SEO",
       externalUrl: "https://pawfecthouse.com/",
     },
@@ -58,7 +58,7 @@ export default function EcommercePage() {
       id: 4,
       title: "JNO E-commerce US",
       description: "Freelance E-Commerce Specialist: Coordinate supply chain operations to ensure inventory availability and timely restocking. Create and optimize Amazon FBA storefront product listings with high-quality descriptions and pricing.",
-      image: "/images/ad.png",
+      image: "/images/cards/ec-jno.jpg",
       category: "Amazon FBA Specialist",
       externalUrl: "https://www.junoecommerce.com/",
     },
@@ -66,7 +66,7 @@ export default function EcommercePage() {
       id: 5,
       title: "Lauren Digital Studio",
       description: "Freelance Virtual Assistant: Oversee Etsy store day-to-day operations to ensure seamless user experiences and order fulfillment. Manage customer relationships and support to drive retention.",
-      image: "/images/focus-help-app.png",
+      image: "/images/cards/ec-lauren.jpg",
       category: "Etsy Operations VA",
       externalUrl: "https://www.etsy.com",
     },
@@ -74,7 +74,7 @@ export default function EcommercePage() {
       id: 6,
       title: "Bomstom",
       description: "Freelance Website Developer: Adapt development strategies to stay ahead of the dropshipping market. Build and scale online store website using WordPress, HTML, CSS, and JavaScript.",
-      image: "/images/businesslanding.png",
+      image: "/images/cards/ec-bomstom.jpg",
       category: "Dropshipping Web Developer",
       externalUrl: "https://wordpress.org",
     },
@@ -91,8 +91,9 @@ export default function EcommercePage() {
 
       <div className="relative z-10 pt-24">
         <PageHeader
-          title="E-Commerce Storefronts"
-          subtitle="I build, optimize, and manage e-commerce storefronts that drive conversions, streamline operations, and boost sales."
+          title="Freelance Shopify Developer for E-Commerce Stores"
+          subtitle="Store builds, product pages and marketing setup that make buying easier."
+          intro="I've worked on Shopify stores since 2021. I can build or tidy up your store, organize products and collections, write product descriptions and set up Meta ads, Google Ads and Klaviyo, so you spend less time fixing and more time selling."
         />
 
         {/* Icon row */}

@@ -20,7 +20,7 @@ export default function VideoEditingPage() {
       id: 1,
       title: "Ecommerce Product Video",
       description: "Professional product showcase designed to drive sales and engagement with high-conversion visuals.",
-      image: "/ecommerce.png",
+      image: "/images/cards/vd-ecom.jpg",
       category: "E-commerce",
       externalUrl: "https://drive.google.com/file/d/1u-R51ZwLyhccnx6Syns9vDmIN7vMMqAQ/view?usp=sharing",
     },
@@ -28,7 +28,7 @@ export default function VideoEditingPage() {
       id: 2,
       title: "Corporate Video",
       description: "High-quality corporate storytelling and brand presentation for professional business narratives.",
-      image: "/corporate.png",
+      image: "/images/cards/vd-corp.jpg",
       category: "Corporate",
       externalUrl: "https://drive.google.com/file/d/1-aPEj01A7YcaQ9yAPZErmChb7gd24AvS/view?usp=sharing",
     },
@@ -36,7 +36,7 @@ export default function VideoEditingPage() {
       id: 3,
       title: "AI Generated Ad",
       description: "Innovative advertisement created using cutting-edge AI video generation tools and techniques.",
-      image: "/ai.png",
+      image: "/images/cards/vd-ai.jpg",
       category: "AI Production",
       externalUrl: "https://drive.google.com/file/d/1VFyXGCsvcuaMEf4qhrKfKKUoV9zfuBop/view?usp=sharing",
     },
@@ -44,7 +44,7 @@ export default function VideoEditingPage() {
       id: 4,
       title: "Social Media Video",
       description: "Engaging content optimized for YouTuve to capture mobile audiences.",
-      image: "/social.png",
+      image: "/images/cards/vd-social.jpg",
       category: "Social Media",
       externalUrl: "https://drive.google.com/file/d/1HzlVvgFdFHLGVvYilp5vhr-BBiCUy2ea/view",
     },
@@ -52,7 +52,7 @@ export default function VideoEditingPage() {
       id: 5,
       title: "SaaS Product Explainer",
       description: "High-impact explainer video designed to simplify complex software concepts and drive user sign-ups.",
-      image: "/explainer.png",
+      image: "/images/cards/vd-explainer.jpg",
       category: "Motion Graphics",
       externalUrl: "https://drive.google.com/file/d/1xBouM0xNH83xzYGj1TuVz_-TR4RpIXve/view?usp=sharing",
     },
@@ -67,8 +67,9 @@ export default function VideoEditingPage() {
 
       <div className="relative z-10 pt-24">
         <PageHeader
-          title="Video Editing"
-          subtitle="I blend visuals, sound, and motion to create compelling narratives that leave a lasting impression."
+          title="Freelance Video Editor for YouTube and Brands"
+          subtitle="Product videos, explainers, social clips and ads edited to hold attention."
+          intro="I've edited videos for a smart home and tech YouTube channel and for brand projects. I cut for a clear story, clean sound and the platform it's going on, so viewers get your point and know what to do next."
         />
         <ProjectsGrid projects={videoProjects} />
       </div>

@@ -5,9 +5,10 @@ import { motion } from "framer-motion"
 interface PageHeaderProps {
   title: string
   subtitle: string
+  intro?: string
 }
 
-export default function PageHeader({ title, subtitle }: PageHeaderProps) {
+export default function PageHeader({ title, subtitle, intro }: PageHeaderProps) {
   return (
     <section className="relative min-h-[50vh] flex items-center justify-center overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_rgba(255,255,255,0.1)_1px,_transparent_1px)] bg-[length:40px_40px] opacity-30"></div>
@@ -20,7 +21,7 @@ export default function PageHeader({ title, subtitle }: PageHeaderProps) {
         transition={{ duration: 0.8 }}
       >
         <motion.h1
-          className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6"
+          className={`font-bold mb-6 ${intro ? "text-3xl md:text-5xl lg:text-6xl" : "text-4xl md:text-6xl lg:text-7xl"}`}
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
@@ -35,6 +36,7 @@ export default function PageHeader({ title, subtitle }: PageHeaderProps) {
         >
           {subtitle}
         </motion.p>
+        {intro && <p className="mt-5 text-base leading-7 text-gray-400">{intro}</p>}
       </motion.div>
     </section>
   )
