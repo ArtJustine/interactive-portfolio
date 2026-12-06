@@ -58,18 +58,10 @@ export default function MarketingPage() {
     {
       id: 4,
       title: "JNO E-commerce US",
-      description: "Product listing and pricing work to support Amazon store sales.",
+      description: "PPC ads and product listing work to support Amazon store sales.",
       image: "/images/cards/mk-jno.jpg",
       category: "PPC Advertising",
       externalUrl: "https://www.junoecommerce.com/",  
-    },
-    {
-      id: 5,
-      title: "Affiliate & Influencer Marketing",
-      description: "Affiliate and niche influencer outreach to help brands earn trust.",
-      image: "/images/cards/mk-affiliate.jpg",
-      category: "Affiliate Marketing",
-      externalUrl: "https://impact.com/",
     },
   ]
 
