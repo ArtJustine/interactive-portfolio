@@ -75,8 +75,8 @@ export default function MainNav() {
 
   return (
     <>
-      <header className="fixed top-0 left-0 right-0 z-50 p-3 md:p-6 flex justify-between items-center">
-        <div className="z-50">
+      <div className="fixed top-0 left-0 z-30 p-3 md:p-6">
+        <div>
           <CircularTextButton
             text="ART GONZALES • FREELANCER "
             imageSrc="/images/logo.png"
@@ -88,10 +88,12 @@ export default function MainNav() {
             textOpacity={0.8}
           />
         </div>
+      </div>
+      <header className="fixed top-0 right-0 z-50 p-3 md:p-6">
         <Button
           variant="ghost"
           size="icon"
-          className="text-white z-50 ml-auto"
+          className="text-white"
           onClick={toggleMenu}
           aria-label={isOpen ? "Close menu" : "Open menu"}
         >
