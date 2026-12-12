@@ -102,7 +102,7 @@ export default function MainNav() {
       <AnimatePresence>
         {isOpen && (
           <motion.div
-            className="fixed inset-0 bg-black/95 backdrop-blur-md z-40 flex flex-col overflow-y-auto overscroll-contain mt-16 md:mt-0"
+            className="fixed inset-0 bg-black/60 backdrop-blur-lg z-40 flex flex-col overflow-y-auto overscroll-contain pt-16 md:pt-0"
             initial="closed"
             animate="open"
             exit="closed"
